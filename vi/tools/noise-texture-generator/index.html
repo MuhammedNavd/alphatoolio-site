@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="vi" dir="ltr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Tạo kết cấu nhiễu hạt (Noise Texture) — AlphaToolio</title>
+    
+    <meta name="theme-color" content="#f5efe6" />
+    <link rel="icon" href="/alphatoolio-site/favicon.ico" sizes="any" />
+    <link rel="icon" type="image/svg+xml" href="/alphatoolio-site/icon.svg" />
+    <link rel="apple-touch-icon" href="/alphatoolio-site/icons/apple-touch-icon.png" />
+    <link rel="manifest" href="/alphatoolio-site/manifest.webmanifest" />
+    <script type="module" crossorigin src="/alphatoolio-site/assets/index-DrvQojPH.js"></script>
+    <link rel="stylesheet" crossorigin href="/alphatoolio-site/assets/index-DAT0873i.css">
+      <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' data: blob:; font-src 'self' data:; connect-src 'self' https: http:; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'none'" />
+    <meta name="description" content="Tổng hợp kết cấu hạt đơn sắc hoặc đa sắc theo thủ tục trên Canvas và xuất thành các ô gạch PNG sắc nét." />
+    <link rel="canonical" href="https://muhammednavd.github.io/alphatoolio-site/vi/tools/noise-texture-generator/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="AlphaToolio" />
+    <meta property="og:title" content="Tạo kết cấu nhiễu hạt (Noise Texture) — AlphaToolio" />
+    <meta property="og:description" content="Tổng hợp kết cấu hạt đơn sắc hoặc đa sắc theo thủ tục trên Canvas và xuất thành các ô gạch PNG sắc nét." />
+    <meta property="og:url" content="https://muhammednavd.github.io/alphatoolio-site/vi/tools/noise-texture-generator/" />
+    <meta property="og:image" content="https://muhammednavd.github.io/alphatoolio-site/og.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Tạo kết cấu nhiễu hạt (Noise Texture) — AlphaToolio" />
+    <meta name="twitter:description" content="Tổng hợp kết cấu hạt đơn sắc hoặc đa sắc theo thủ tục trên Canvas và xuất thành các ô gạch PNG sắc nét." />
+    <meta name="twitter:image" content="https://muhammednavd.github.io/alphatoolio-site/og.png" />
+    <link rel="alternate" hreflang="x-default" href="https://muhammednavd.github.io/alphatoolio-site/tools/noise-texture-generator/" />
+    <link rel="alternate" hreflang="en" href="https://muhammednavd.github.io/alphatoolio-site/tools/noise-texture-generator/" />
+    <link rel="alternate" hreflang="zh" href="https://muhammednavd.github.io/alphatoolio-site/zh/tools/noise-texture-generator/" />
+    <link rel="alternate" hreflang="ja" href="https://muhammednavd.github.io/alphatoolio-site/ja/tools/noise-texture-generator/" />
+    <link rel="alternate" hreflang="es" href="https://muhammednavd.github.io/alphatoolio-site/es/tools/noise-texture-generator/" />
+    <link rel="alternate" hreflang="fr" href="https://muhammednavd.github.io/alphatoolio-site/fr/tools/noise-texture-generator/" />
+    <link rel="alternate" hreflang="de" href="https://muhammednavd.github.io/alphatoolio-site/de/tools/noise-texture-generator/" />
+    <link rel="alternate" hreflang="hi" href="https://muhammednavd.github.io/alphatoolio-site/hi/tools/noise-texture-generator/" />
+    <link rel="alternate" hreflang="pt" href="https://muhammednavd.github.io/alphatoolio-site/pt/tools/noise-texture-generator/" />
+    <link rel="alternate" hreflang="ru" href="https://muhammednavd.github.io/alphatoolio-site/ru/tools/noise-texture-generator/" />
+    <link rel="alternate" hreflang="te" href="https://muhammednavd.github.io/alphatoolio-site/te/tools/noise-texture-generator/" />
+    <link rel="alternate" hreflang="ta" href="https://muhammednavd.github.io/alphatoolio-site/ta/tools/noise-texture-generator/" />
+    <link rel="alternate" hreflang="pl" href="https://muhammednavd.github.io/alphatoolio-site/pl/tools/noise-texture-generator/" />
+    <link rel="alternate" hreflang="nl" href="https://muhammednavd.github.io/alphatoolio-site/nl/tools/noise-texture-generator/" />
+    <link rel="alternate" hreflang="kn" href="https://muhammednavd.github.io/alphatoolio-site/kn/tools/noise-texture-generator/" />
+    <link rel="alternate" hreflang="vi" href="https://muhammednavd.github.io/alphatoolio-site/vi/tools/noise-texture-generator/" />
+    <link rel="alternate" hreflang="id" href="https://muhammednavd.github.io/alphatoolio-site/id/tools/noise-texture-generator/" />
+    <link rel="alternate" hreflang="ur" href="https://muhammednavd.github.io/alphatoolio-site/ur/tools/noise-texture-generator/" />
+    <link rel="alternate" hreflang="bho" href="https://muhammednavd.github.io/alphatoolio-site/bho/tools/noise-texture-generator/" />
+    <link rel="alternate" hreflang="mai" href="https://muhammednavd.github.io/alphatoolio-site/mai/tools/noise-texture-generator/" />
+    <link rel="alternate" hreflang="ko" href="https://muhammednavd.github.io/alphatoolio-site/ko/tools/noise-texture-generator/" />
+    <link rel="alternate" hreflang="bn" href="https://muhammednavd.github.io/alphatoolio-site/bn/tools/noise-texture-generator/" />
+    <link rel="alternate" hreflang="ar" href="https://muhammednavd.github.io/alphatoolio-site/ar/tools/noise-texture-generator/" />
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>

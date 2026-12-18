@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /alphatoolio-site/
+
+Sitemap: https://muhammednavd.github.io/alphatoolio-site/sitemap.xml
