@@ -1,4 +1,4 @@
 User-agent: *
-Allow: /alphatoolio-site/
+Allow: /
 
-Sitemap: https://muhammednavd.github.io/alphatoolio-site/sitemap.xml
+Sitemap: https://alphatoolio.vercel.app/sitemap.xml

@@ -3,28 +3,28 @@
 > AlphaToolio is a local-first browser toolbox with 588 tools in 13 categories. Files are processed on the user's device with no uploads. A free Windows desktop app is also available.
 
 ## Main pages
-- [Home](https://muhammednavd.github.io/alphatoolio-site/): Tool catalog and search
-- [Pipelines](https://muhammednavd.github.io/alphatoolio-site/pipelines/): One-click local workflows
-- [Career](https://muhammednavd.github.io/alphatoolio-site/career/): Resume and cover letter tools
-- [Privacy](https://muhammednavd.github.io/alphatoolio-site/privacy/): Local processing and data handling
-- [Changelog](https://muhammednavd.github.io/alphatoolio-site/changelog/): Release notes
+- [Home](https://alphatoolio.vercel.app/): Tool catalog and search
+- [Pipelines](https://alphatoolio.vercel.app/pipelines/): One-click local workflows
+- [Career](https://alphatoolio.vercel.app/career/): Resume and cover letter tools
+- [Privacy](https://alphatoolio.vercel.app/privacy/): Local processing and data handling
+- [Changelog](https://alphatoolio.vercel.app/changelog/): Release notes
 
 ## Categories
-- [Images](https://muhammednavd.github.io/alphatoolio-site/images/)
-- [PDF](https://muhammednavd.github.io/alphatoolio-site/pdf/)
-- [Data](https://muhammednavd.github.io/alphatoolio-site/data/)
-- [Developer](https://muhammednavd.github.io/alphatoolio-site/developer/)
-- [Text](https://muhammednavd.github.io/alphatoolio-site/text/)
-- [Design](https://muhammednavd.github.io/alphatoolio-site/design/)
-- [Career](https://muhammednavd.github.io/alphatoolio-site/career/)
-- [Files](https://muhammednavd.github.io/alphatoolio-site/files/)
-- [Utilities](https://muhammednavd.github.io/alphatoolio-site/utilities/)
-- [Business](https://muhammednavd.github.io/alphatoolio-site/business/)
-- [Social](https://muhammednavd.github.io/alphatoolio-site/social/)
-- [Security](https://muhammednavd.github.io/alphatoolio-site/security/)
-- [Media](https://muhammednavd.github.io/alphatoolio-site/media/)
+- [Images](https://alphatoolio.vercel.app/images/)
+- [PDF](https://alphatoolio.vercel.app/pdf/)
+- [Data](https://alphatoolio.vercel.app/data/)
+- [Developer](https://alphatoolio.vercel.app/developer/)
+- [Text](https://alphatoolio.vercel.app/text/)
+- [Design](https://alphatoolio.vercel.app/design/)
+- [Career](https://alphatoolio.vercel.app/career/)
+- [Files](https://alphatoolio.vercel.app/files/)
+- [Utilities](https://alphatoolio.vercel.app/utilities/)
+- [Business](https://alphatoolio.vercel.app/business/)
+- [Social](https://alphatoolio.vercel.app/social/)
+- [Security](https://alphatoolio.vercel.app/security/)
+- [Media](https://alphatoolio.vercel.app/media/)
 
 ## Notes
 - No analytics, ads, accounts, or uploads.
 - Tools run offline after first load and in the desktop app.
-- Sitemap: https://muhammednavd.github.io/alphatoolio-site/sitemap.xml
+- Sitemap: https://alphatoolio.vercel.app/sitemap.xml
